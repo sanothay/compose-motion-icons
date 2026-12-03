@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Upgraded the Gradle wrapper to 9.9.3 and fixed the `icons` wasmJs target so its
+  Compose UI tests bundle a Skiko-loading executable.
+
 ## 0.3.0 (2026-11-25)
 
 10 more icons, 40 in all. Batch 3: messaging and shopping.

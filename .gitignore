@@ -7,3 +7,6 @@ local.properties
 .DS_Store
 captures/
 .spyglass/library/
+
+# graphify knowledge graph (local, regenerated)
+graphify-out/
